@@ -1,0 +1,264 @@
+.roadmap_component {
+    padding-top: clamp(2.5rem, 1.4433962264rem + 3.2075471698vw, 5rem)
+}
+
+.roadmap_component-wrapper {
+    justify-content: center;
+    margin: 0 auto;
+    max-width: 1648px;
+    padding-left: clamp(1.5625rem, -.4610849057rem + 8.4198113208vw, 8.125rem);
+    padding-right: 7px;
+    position: relative
+}
+
+.roadmap_component-wrapper,
+.roadmap_component-wrapper-steps {
+    align-items: center;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex
+}
+
+.roadmap_component-wrapper-steps {
+    flex-direction: column;
+    height: 79%;
+    justify-content: space-between;
+    left: 0;
+    position: absolute;
+    top: 12%;
+    width: clamp(.9375rem, -0.9923359057rem + 8.4198113208vw, 7.5rem)
+}
+
+.roadmap_component-wrapper-steps .wrapper-step {
+    align-items: center;
+    background: linear-gradient(174deg, #0ec63a, #08a32d);
+    border-radius: 100%;
+    color: #fff;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    font-size: clamp(.5625rem, .1202830189rem + 1.6839622642vw, 1.875rem);
+    font-weight: 700;
+    height: clamp(.9375rem, .0300707547rem + 3.6084905661vw, 3.75rem);
+    justify-content: center;
+    text-align: center;
+    width: clamp(.9375rem, .0300707547rem + 3.6084905661vw, 3.75rem)
+}
+
+.roadmap_component-wrapper-steps:after {
+    background-color: #595959;
+    content: "";
+    display: block;
+    height: 100%;
+    position: absolute;
+    width: clamp(.1875rem, .108254717rem + .2405660377vw, .375rem);
+    z-index: -1
+}
+
+.roadmap_component-wrapper-weeks {
+    align-items: center;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 100%;
+    padding-right: 3%;
+    justify-content: center
+}
+
+.roadmap_component-wrapper-week {
+    width: 100%
+}
+
+.roadmap_component-wrapper-week .week-title {
+    color: #000;
+    font-size: clamp(.875rem,.1533018868rem + 3.3962264151vw,2.525rem);
+    font-weight: 700;
+    padding-bottom: 10px;
+    text-align: center
+}
+
+.roadmap_component-wrapper-week .week-content {
+    align-items: flex-start;
+    background: hsla(0, 0%, 100%, .16);
+    border-radius: 19px;
+    box-shadow: 0 4px 17px 0 rgba(0, 0, 0, .25);
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: clamp(.9375rem, .3708726415rem + 2.0047169811vw, 2.5rem);
+    width: 100%
+}
+
+.roadmap_component-wrapper-week .week-content-row {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: flex-start;
+    order: 1;
+    width: 100%
+}
+
+.roadmap_component-wrapper-week .week-content-video {
+    align-items: flex-end;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    gap: 15px;
+    justify-content: space-between;
+    order: 2;
+    width: 100%
+}
+
+.content-video-wrp{
+    margin: 0 auto;
+}
+
+.roadmap_component-wrapper-week .week-content-video video {
+    border-radius: 15px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    -o-object-fit: contain;
+    object-fit: contain;
+    width: clamp(7.5rem, 3.3077830189rem + 14.4339622642vw, 18.75rem)
+}
+
+.roadmap_component-wrapper-week .week-content-video-subTitle {
+    align-items: center;
+    background: linear-gradient(207deg, #6dda87, #3a7448);
+    border-radius: 10px;
+    color: #fff;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    font-size: clamp(0.325rem, .3643867925rem + 1.2264150943vw, 0.90rem);
+    font-weight: 700;
+    height: clamp(2.5rem, 1.6999976415rem + 2.0047169811vw, 4.0625rem);
+    justify-content: center;
+    margin-left: auto;
+    line-height: 100%;
+    margin-right: auto;
+    text-align: center;
+    width: clamp(11rem, 7.7482311321rem + 7.5377358491vw, 16.875rem);
+}
+
+.roadmap_component-wrapper-week .week-content-infoColumn {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex: 50%;
+    flex-direction: column;
+    gap: 10px
+}
+
+.roadmap_component-wrapper-week .week-content-infoColumn-title {
+    color: #000;
+    font-size: clamp(.875rem, .3859080189rem + 1.6839622642vw, 2.1875rem);
+    font-weight: 700
+}
+
+.roadmap_component-wrapper-week .week-content-infoColumn-text {
+    color: #000;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    font-size: clamp(.625rem, .1904481132rem + 1.6037735849vw, 1.275rem);
+    font-weight: 400;
+    gap: clamp(.3125rem, .0952240566rem + .8018867924vw, .9375rem);
+    line-height: 123%
+}
+
+.roadmap_component-wrapper-week .week-content-infoColumn-text img {
+    -o-object-fit: contain;
+    object-fit: contain;
+    width: clamp(.75rem, .3989386792rem + 1.1226415095vw, 1.625rem)
+}
+
+.wrapper-step-2,
+.wrapper-step-3 {
+    position: relative;
+    top: -3%
+}
+
+.roadmap_component-wrapper-week .infoColumn-2,
+.roadmap_component-wrapper-week .infoColumn-3,
+.roadmap_component-wrapper-week .infoColumn-6,
+.roadmap_component-wrapper-week .infoColumn-7 {
+    gap: 20px
+}
+
+.content-video-1,
+.content-video-2,
+.content-video-3,
+.content-video-4 {
+    margin-top: -5%
+}
+
+@media(min-width:550px){
+    .content-video-1,
+    .content-video-2,
+    .content-video-3,
+    .content-video-4 {
+        margin-top: -5%
+    }
+}
+
+
+@media(min-width:800px) {
+    .roadmap_component-wrapper-week .week-content-video {
+        align-items: center;
+        flex-direction: column;
+        height: 100%;
+        flex: 45%;
+        justify-content: center;
+        margin: auto 0;
+        order: 1;
+        padding: 0 10px;
+        width: auto
+    }
+
+    .content-video-1,
+    .content-video-2 {
+        margin-top: 0
+    }
+
+    .roadmap_component-wrapper-week .infoColumn-2,
+    .roadmap_component-wrapper-week .infoColumn-3,
+    .roadmap_component-wrapper-week .infoColumn-6,
+    .roadmap_component-wrapper-week .infoColumn-7,
+    .roadmap_component-wrapper-week .week-content-infoColumn {
+        gap: 15px
+    }
+
+    .roadmap_component-wrapper-week .week-content-row {
+        order: 2;
+        align-items: center;
+    }
+
+    .roadmap_component-wrapper-week .week-content-video video {
+        order: 1
+    }
+
+    .roadmap_component-wrapper-week .week-content-video-subTitle {
+        order: 2
+    }
+
+    .roadmap_component-wrapper-week .week-content {
+        flex-direction: row
+    }
+}
+
+@media(min-width:1500px) {
+
+    .wrapper-step-2,
+    .wrapper-step-3 {
+        position: relative;
+        top: 0
+    }
+}
